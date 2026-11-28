@@ -23,6 +23,7 @@ I help small and mid-sized companies find the work their team repeats every day 
 | [n8n-ai-automations](https://github.com/ceq2000/n8n-ai-automations) | n8n workflows: AI inbound lead triage (Apollo + Claude), weekly AI event research | Code |
 | [eventradar](https://github.com/ceq2000/eventradar) | Bilingual event calendar filled weekly by an AI research workflow | [Live demo](https://eventradar-three.vercel.app/) |
 | [pipelinemgr](https://github.com/ceq2000/pipelinemgr) | Sales pipeline CRM with a forecast dashboard (white-labeled case study) | [Live demo](https://pipelinemgr-ptbq.vercel.app/) |
+| Lotline (prototype) | Bilingual car-mall kiosk: find a car across dealers, get directions, track the purchase on your phone | [Prototype](https://car-kiosk.vercel.app/) |
 
 **Tools:** n8n · Claude and Claude Code · Cursor · Apollo · HubSpot · Slack · REST APIs and webhooks · React · TypeScript · Vercel
 
