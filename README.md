@@ -20,6 +20,6 @@ I help small and mid-sized companies find the work their team repeats every day 
 
 **Tools:** n8n · Claude and Claude Code · Cursor · Apollo · HubSpot · Slack · REST APIs and webhooks · React · TypeScript · Vercel
 
-**Background:** 25+ years building websites and running digital projects for brands; agency founder; business development lead at [Global Digital Services](https://gdservices.io/). Scrum-trained delivery lead. Bilingual English/Spanish, based in Medellín, Colombia (UTC-5).
+**Background:** 25+ years building websites and running digital projects for brands; agency founder; business development lead at [Global Digital Services](https://gdservices.io/). Scrum-trained delivery lead. Bilingual English/Spanish, based in Medellín, Colombia (UTC-5). US and Colombian citizen: I contract with US companies as a US person, on US Eastern time.
 
 **Work with me:** [Upwork](https://www.upwork.com/freelancers/~017a0024bb2f05f1a2) · [Portfolio](https://ceq2000.github.io)
