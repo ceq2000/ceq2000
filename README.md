@@ -10,6 +10,12 @@ I help small and mid-sized companies find the work their team repeats every day 
 
 **How I work:** discovery (1 week) → pilot with a human approving every step (2 to 3 weeks) → rollout and care. Every pilot is measured against a baseline, and you own the code.
 
+**Working with me**
+- A short written update every Friday: what shipped, what's next, what I need from you
+- Replies the same business day, Monday to Friday, US Eastern hours
+- Slack, email or your project board, whichever your team already uses
+- Everything is built in your accounts and documented, so you're never locked in
+
 **Working examples**
 
 | Project | What it shows | Links |
